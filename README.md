@@ -58,3 +58,13 @@ npx -y github:toxicdreamsnederland/dynonode-compliance-mcp ai-act "Customer supp
 - **EU AI Act Sentinel (Free 2-Min Classifier · €49 Conformity Dossier PDF):** [https://aiact.dynonode.com](https://aiact.dynonode.com)
 - **SupaLaunch Kit (Next.js 15 + Supabase RLS + Atomic AI Credit Caps · €69):** [https://supalaunch.dynonode.com](https://supalaunch.dynonode.com)
 - **SQLPulse MCP (Read-Only SQL & EXPLAIN MCP Server):** [https://sqlpulse.dynonode.com](https://sqlpulse.dynonode.com)
+
+<!-- DYNONODE-V6-GLOBAL-MESH -->
+---
+## Official MCP Registry, Free Live Scanners & Open Benchmarks (DynoNode v6.0)
+
+- **Official MCP Registry (`registry.modelcontextprotocol.io`):** `io.github.toxicdreamsnederland/dynonode-mcp` · `io.github.toxicdreamsnederland/sqlpulse-mcp` · `io.github.toxicdreamsnederland/dynonode-compliance-mcp` · `io.github.toxicdreamsnederland/dynonode-guard`
+- **Remote Streamable-HTTP MCP Endpoint (8 Tools, Zero Local Setup):** `https://pay.dynonode.com/mcp` ([Documentation](https://mcp.dynonode.com))
+- **10 Free Legal, WCAG 2.2 AA, EU AI Act & FinOps Scanners (EN · DE · FR · ES · NL):** [https://www.dynonode.com/tools/](https://www.dynonode.com/tools/)
+- **2026 Global Web Accessibility & AI-GEO Readiness Open Dataset (CC-BY-4.0):** [https://www.dynonode.com/stats/](https://www.dynonode.com/stats/)
+- **Crown-Jewel Engineering Labs:** [WCAG Sentinel](https://wcag.dynonode.com) · [EU AI Act Sentinel](https://aiact.dynonode.com) · [SQLPulse](https://sqlpulse.dynonode.com) · [TokenLedger](https://tokenledger.dynonode.com) · [RevenueGuard](https://revenueguard.dynonode.com) · [SupaLaunch](https://supalaunch.dynonode.com)
