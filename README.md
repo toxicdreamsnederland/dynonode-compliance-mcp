@@ -1,5 +1,7 @@
 # DynoNode Compliance MCP — WCAG 2.2 AA, US ADA, EU EAA & EU AI Act
 
+[![toxicdreamsnederland/dynonode-compliance-mcp MCP server](https://glama.ai/mcp/servers/toxicdreamsnederland/dynonode-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/toxicdreamsnederland/dynonode-compliance-mcp)
+
 [![WCAG 2.2 AA Checked](https://wcag.dynonode.com/badge/wcag.svg?domain=wcag.dynonode.com)](https://wcag.dynonode.com)
 [![EU AI Act Classified](https://aiact.dynonode.com/badge/aiact.svg?tier=art50)](https://aiact.dynonode.com)
 
