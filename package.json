@@ -1,6 +1,6 @@
 {
   "name": "dynonode-compliance-mcp",
-  "version": "1.0.0",
+  "version": "6.1.0",
   "description": "Deterministic WCAG 2.2 AA / US ADA / EU EAA static-HTML auditor and EU AI Act (2024/1689) risk classifier — Remote HTTP MCP Server, CLI & GitHub Action.",
   "type": "module",
   "license": "MIT",
