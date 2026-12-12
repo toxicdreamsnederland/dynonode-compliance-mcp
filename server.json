@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.toxicdreamsnederland/dynonode-compliance-mcp",
-  "title": "DynoNode WCAG 2.2 AA, EAA 2025 & EU AI Act MCP",
-  "description": "Live WCAG 2.2 AA, ADA Title II/III, BFSG/EAA 2025 & EU AI Act Reg. 2024/1689 Annex III/IV verificati",
+  "title": "DynoNode WCAG 2.2 AA, EU EAA & EU AI Act MCP",
+  "description": "Live WCAG 2.2 AA, US ADA, EU EAA & EU AI Act (Reg. 2024/1689) compliance checks over HTTP MCP.",
   "websiteUrl": "https://wcag.dynonode.com",
   "repository": {
     "url": "https://github.com/toxicdreamsnederland/dynonode-compliance-mcp",
     "source": "github"
   },
-  "version": "6.0.0",
+  "version": "6.1.0",
   "remotes": [
     {
       "type": "streamable-http",
